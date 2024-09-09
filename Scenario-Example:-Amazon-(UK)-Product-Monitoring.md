@@ -17,7 +17,7 @@ You want to keep track of the price of a specific printer ink cartridge on Amazo
 * US website: Update links and currency symbols, as well as color spellings
 * German website: Update links, replace `"£"` with `"EUR "` 
 
-## json
+## JSON
 
 ```
 {
