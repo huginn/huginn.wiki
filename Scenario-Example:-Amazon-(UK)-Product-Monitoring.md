@@ -1,19 +1,18 @@
 ## Brief
+This is an example of using the Huginn automation system to monitor the price of printer ink cartridges on the Amazon website.
 
 ### Use Case:
 
 You want to keep track of the price of a specific printer ink cartridge on Amazon UK and receive notifications when the price drops below a certain threshold.
 
-### Introduction
-
-This is an example of using the Huginn automation system to monitor the price of printer ink cartridges on the Amazon website. The system can be used across Amazon websites in different countries/regions, requiring only updates to some links and currency symbols. It includes the following main components:
+### Components
 
 * Website Agent: Periodically checks price and color information, and stores the results as events.
 * Email Agent: Sends notifications when events are received.
 * Trigger Agent: Monitors price events and triggers new events when the price falls below a threshold.
 * Formatter Agent: Formats event output to generate more user-friendly messages.
 
-## Also applicable to other websites
+### Applicable to other websites
 
 * US website: Update links and currency symbols, as well as color spellings
 * German website: Update links, replace `"£"` with `"EUR "` 
