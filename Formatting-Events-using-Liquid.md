@@ -53,7 +53,7 @@ An Agent object has the following keys (excerpt).
 | `uri_expand` | returns the destination URL of a given URL by recursively following redirects, up to 5 times in a row. |
 | `unescape` | unescapes (basic) HTML entities in a string.  This currently decodes the following entities only: `&apos;`, `&quot;`, `&lt;`, `&gt;`, `&amp;`, `&#dd;` and `&#xhh;`. |
 | `to_xpath` | returns an XPath literal or expression that evaluates to the original string for use in a WebsiteAgent. |
-| `regex_extract` | extract a matching substring found in a string.  It takes a regex pattern followed by an optional group index.  e.g. To capture a version number from a phrase `{% assign phrase = "Product version 1.0.5 has been released." %}`, try this: `{{ phrase \| regex_extract: "[\\d.]+" }}` or more specifically: `{{ phrase \| regex_extract: "version (?<ver>[\\d.]+)", "ver" }}` / `{{ phrase \| regex_extract: "version ([\\d.]+)", 1 }}` (New feature since 2023-02-19) |
+| `regex_extract` | extract a matching substring found in a string.  It takes a regex pattern followed by an optional group index.  e.g. To capture a version number from a phrase `{% assign phrase = "Product version 1.0.5 has been released." %}`, try this: `{{ phrase \| regex_extract: "[\d.]+" }}` or more specifically: `{{ phrase \| regex_extract: "version (?<ver>[\d.]+)", "ver" }}` / `{{ phrase \| regex_extract: "version ([\d.]+)", 1 }}` (New feature since 2023-02-19) |
 | `regex_replace` & `regex_replace_first` | replace all/first regex matching strings with a substring. Very similar to the [built in replace](https://shopify.github.io/liquid/filters/replace/).  |
 | `json` | takes the object provided and serializes it into a JSON string: `{{ data \| json }}` |
 | `as_object` | Returns a Ruby object |
