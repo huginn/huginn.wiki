@@ -59,20 +59,6 @@ As mentioned, [bundler][bundler] helps to manage dependencies. Run `bundle` to i
 bundle
 ```
 
-## Step 5 - Create a secret
-
-Create a secret key...
-
-```shell
-rake secret
-```
-
-...and edit the .env file, pasting the newly generated key into the section near the top
-
-```shell
-APP_SECRET_TOKEN=<new value here>
-```
-
 ### Troubleshooting
 #### mysql2
 If you receive an error like the one below, you have failed to install the [mysql2][mysql2] gem. Continue reading after the error message.
@@ -112,7 +98,21 @@ apt-get install mysql-devel
 
 Once you have installed the dependencies, you can install [mysql2][mysql2] individually via `gem install mysql2`. After it installs, re-run `bundle`.
 
-## Step 5 - Install and start mysql-server
+## Step 5 - Create a secret
+
+Create a secret key...
+
+```shell
+rake secret
+```
+
+...and edit the .env file, pasting the newly generated key into the section near the top
+
+```shell
+APP_SECRET_TOKEN=<new value here>
+```
+
+## Step 6 - Install and start mysql-server
 Install [mysql-server][mysql-server] and start it up (`apt-get` will automatically start the process).
 
 [mysql-server]: https://launchpad.net/mysql-server
@@ -121,7 +121,7 @@ Install [mysql-server][mysql-server] and start it up (`apt-get` will automatical
 apt-get install mysql-server
 ```
 
-## Step 6 - Follow the rest of Quick Start
+## Step 7 - Follow the rest of Quick Start
 From here on, the [Getting Started][getting-started] section of the [README][README] should be able to guide you.
 
 [getting-started]: https://github.com/huginn/huginn#getting-started
