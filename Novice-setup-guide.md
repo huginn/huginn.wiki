@@ -44,10 +44,33 @@ gem install rake bundler
 [bundler]: http://gembundler.com/
 
 ## Step 4 - Install local dependencies
-As mentioned, [bundler][bundler] helps to manage dependencies. Verify you are in the cloned `huginn` directory. Run `bundle` to install Huginn's dependencies.
+
+Verify you are in the cloned `huginn` directory.
+
+Make a copy of the .env file, otherwise bundle will fail.
+
+```shell
+cp .env.example .env
+```
+
+As mentioned, [bundler][bundler] helps to manage dependencies. Run `bundle` to install Huginn's dependencies.
 
 ```shell
 bundle
+```
+
+## Step 5 - Create a secret
+
+Create a secret key...
+
+```shell
+rake secret
+```
+
+...and edit the .env file, pasting the newly generated key into the section near the top
+
+```shell
+APP_SECRET_TOKEN=<new value here>
 ```
 
 ### Troubleshooting
