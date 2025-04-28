@@ -1,56 +1,57 @@
- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT6KajqLTWHtTo6IGAvWSrRetJU_fCTeLJGg&s" alt="Our Team / Project">
+# Huginn Wiki
 
-  <h1> April 2025, we are facing financial problems
+Please feel free to add to this wiki!
 
- We're a small team building open-source for everyone</h1>
+### Using Huginn
 
-  <p>Hey! We're 9 developers and designers building something we believe in — free, open tools made to help real people.</p>
-  <p>We've been working on this project in our spare time, late at night, on weekends. It's grown into something bigger than we ever expected.</p>
-  <p>But now... we're hitting a wall.</p>
+* Setting up Locally - [Instructions](https://gist.github.com/mjhea0/b6b58eefc38985380ff9) / [Video](http://www.youtube.com/watch?v=xJTwaRl2_Iw)
+* [Never Forget Your Umbrella Again, with Huginn](http://blog.andrewcantino.com/blog/2014/01/12/never-forget-your-umbrella-again-with-huginn/)
+* [Adding RSS Feeds to Any Site With Huginn](http://blog.andrewcantino.com/blog/2014/04/13/adding-rss-feeds-to-any-site-with-huginn/)
+* [Know when the world changes– with Huginn](http://blog.andrewcantino.com/blog/2014/03/17/know-when-the-world-changes-with-huginn/)
+* [Using Huginn Scenarios to Save Money](http://blog.andrewcantino.com/blog/2014/09/13/using-huginn-scenarios-to-save-money/)
+* [[Agent Configuration Examples]]
+* [[Novice setup guide]]
+* [[Formatting Events and Options using Liquid|Formatting Events using Liquid]]
+* [[Configuring OAuth applications]] (such as Twitter, Basecamp, Dropbox, Tumblr, etc.)
+* [[Private development instructions]]
+* [[Using PostgreSQL instead of MySQL]]
+* [Running Huginn on minimal systems with low RAM & CPU e.g. Raspberry Pi](https://github.com/huginn/huginn/wiki/Running-Huginn-on-minimal-systems-with-low-RAM-&-CPU-e.g.-Raspberry-Pi)
+* [[Parse incoming email with Cloudmailin]]
+* [[Using the ManualEventAgent]]
+* [[SMTP passwords with special characters need to be surrounded by quotes]]
+* [[Generating a filtered full text RSS feed]]
+* [[Using the Twilio Agent]]
+* [[Companies and People using Huginn]]
+* [[Using a Webhook Agent with external software]]
+* [[Browser Emulation Using PhantomJS Cloud]]
+* [[Browser Emulation using fulldom-server]] (easier, but requires a server with shell access)
+* [[Browser Emulation using browserless]] (self hosted)
+* [[Dealing with Deleted Agent Types]]
+* [Using Email Agent and Gmail with 2 Step Verification](https://github.com/huginn/huginn/wiki/Using-Email-Agent-and-Gmail-with-2-Step-Verification)
+* [[Merge Events from Multiple Feeds]]
 
-  <h1>💸 Why we need help</h1>
+### Deploying Huginn
 
-  <p>Hosting, tools, testing — it all costs. And right now, we're running on passion alone. Some of us are burning out. Some are considering dropping out just to stay afloat.</p>
-  <p>We don't want that. We want to keep building. For you. For everyone.</p>
+* [Installation guide for Ubuntu/Debian](https://github.com/cantino/huginn/tree/master/doc/manual)
+* [Run Huginn on Heroku](https://github.com/cantino/huginn/blob/master/doc/heroku/install.md)
+* [Run Huginn on GCP](https://blog.colinarms.com/personal-automation-with-huginn-using-slack-docker-and-gcp)
+* [Deployment with Capistrano](https://github.com/cantino/huginn/blob/master/doc/manual/capistrano.md)
+* [Using Huginn on predeployed Docker container](https://github.com/huginn/huginn/blob/master/doc/docker/install.md)
+* [[Deploying huginn on any server or virtualbox using chef solo and/or vagrant]]
+* [[Apache Huginn configuration]]
+* [[Backing up Huginn]]
+* [Running Many Job Workers](https://github.com/cantino/huginn/blob/master/Procfile#L33-L50)
+* [[Mini Tutorial for installing huginn on dokku]]
+* [Installation Guide for Huginn on C9 or Cloud 9](https://github.com/cantino/huginn/wiki/Deploying-Huginn-on-C9-or-Cloud-9)
+* [Automated deployment on DigitalOcean with Fodor.xyz](https://github.com/cantino/huginn/wiki/Automated-deployment-on-DigitalOcean-with-Fodor.xyz)
+* [Running Huginn under a Docker Swarm Mode cluster](https://geek-cookbook.funkypenguin.co.nz/recipies/huginn/)
+* [Deploying Huginn with Docker on Google Cloud Platform](https://jiayiliu.me/post/2020-08-21-huginn-docker-tmux-gcp/)
+* [Huginn one-click install on alwaysdata](https://www.alwaysdata.com/en/marketplace/huginn/)
 
-  <h1> Support us if you can</h1>
+ 
+### Extending Huginn
 
-  <p>If our project helped you — or if you just believe in open-source — please consider supporting us.</p>
-  
-# ❤️ Support Our Open-Source Project
-
-## Bitcoin (BTC)
-**Address:**  
-`bc1qm0mwdqqnflahn5rvjzhwexdpg7ehqcmv6nz6ve`
-
-## Ethereum (ETH)
-**Address:**  
-`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
-
-## USDT (TRC20)
-**Address:**  
-`TSbcfj5jbjsjhtGYoStynS6sQHVkYcgxCn`
-
-## USDT (ERC20)
-**Address:**  
-`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
-
-## BNB Smart Chain (BEP20)
-**Address:**  
-`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
-
-## Litecoin (LTC)
-**Address:**  
-`LhtaLLebncPRBSQFHLqYL1xvEe6Lo7x891`
-
-## Solana (SOL)
-**Address:**  
-`2xmmxL8DPNu5dUH84iBWTGXFRbWmUc1fp8L4YEx7bLRZ`
-
-
-  
-**Even a small donation helps us stay alive and keep improving. No pressure. Just thanks for being here.**
-
-  
-<p>The Dev Team — We work for you, thank you for your support!
-</p> 
+* [[Creating a new Agent]]
+* [[Debugging an agent]]
+* [Official Agent Suggestions Thread](https://github.com/cantino/huginn/issues/353) - Please add ideas for new Agents!
+* [Scenarios Sharing Subreddit](https://www.reddit.com/r/youragents/) - Please share your scenarios!
