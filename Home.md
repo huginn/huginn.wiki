@@ -29,6 +29,7 @@ Please feel free to add to this wiki!
 * [[Dealing with Deleted Agent Types]]
 * [Using Email Agent and Gmail with 2 Step Verification](https://github.com/huginn/huginn/wiki/Using-Email-Agent-and-Gmail-with-2-Step-Verification)
 * [[Merge Events from Multiple Feeds]]
+* [Monitoring cybersecurity news](https://medium.com/@quentin_14296/monitoring-security-news-with-an-open-source-solution-34c15578c2e0)
 
 ### Deploying Huginn
 
