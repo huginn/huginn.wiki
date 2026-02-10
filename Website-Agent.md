@@ -1,0 +1,1 @@
+tr:nth-child(1) span , tr:nth-child(3) span , tr:nth-child(5) span , tr:nth-child(6) span , tr:nth-child(7) span , tr:nth-child(7) td , tr:nth-child(5) td , tr:nth-child(4) .link+ td , tr:nth-child(3) .link+ td , tr:nth-child(2) .link+ td , tr:nth-child(1) .link+ td , tr:nth-child(1) .type-1__handbook-price-81 , tr:nth-child(3) .type-1__handbook-price-81
