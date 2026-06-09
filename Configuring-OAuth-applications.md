@@ -21,24 +21,6 @@ After your restarted your Huginn instance you should be able to authenticate wit
 
 If you're having issues, see the [debugging section](https://github.com/cantino/huginn/wiki/Configuring-OAuth-applications#debugging-twitter) below.
 
-## 37signals (Basecamp)
-
-If you do not have a 37signals Application yet, visit https://integrate.37signals.com/ and create a new one.
-
-Choose a name for your application, enter your company's name (or your own) and enter a website URL (can be anything).
-
-In the "Integration" section you need to enable "Basecamp", the other 37signals applications are optional.
-
-In the "Redirect URI" text field enter the following and replace `<your-huginn-domain.com>` with the domain of your huginn instance `http://<your-huginn-domain.com>/auth/37signals/callback`
-
-After you create your application you should see your "Client ID" and "Client Secret". As with Twitter above, do the following:
-
-* If you're hosting Huginn yourself, open your Huginn `.env` file and set `THIRTY_SEVEN_SIGNALS_OAUTH_KEY` to the `Client ID` and `THIRTY_SEVEN_SIGNALS_OAUTH_SECRET` to the `Client Secret`.
-* If you're using Heroku, set the necessary environment variables with `heroku config:set THIRTY_SEVEN_SIGNALS_OAUTH_KEY=YOUR-CLIENT-ID` and `heroku config:set THIRTY_SEVEN_SIGNALS_OAUTH_SECRET=YOUR-CLIENT-SECRET`.
-* If you're using OpenShift, set the necessary environment variables with `rhc env set THIRTY_SEVEN_SIGNALS_OAUTH_KEY=YOUR-CLIENT-ID` and `rhc env set THIRTY_SEVEN_SIGNALS_OAUTH_SECRET=YOUR-CLIENT-SECRET`.
-
-After your restarted your Huginn instance you should be able to authenticate with 37signals via the Services page.
-
 ## Dropbox
 
 If you do not have a Dropbox Application yet, visit https://www.dropbox.com/developers/apps/create, select dropbox API app, let it access all the folders, all file types, and click 'Create app'.
@@ -54,6 +36,44 @@ After you create your application you should see your "Client ID" and "Client Se
 * If you're using OpenShift, set the necessary environment variables with `rhc env set DROPBOX_OAUTH_KEY=YOUR-CLIENT-ID` and `rhc env set DROPBOX_OAUTH_SECRET=YOUR-CLIENT-SECRET`.
 
 After your restarted your Huginn instance you should be able to authenticate with Dropbox via the Services page.
+
+## Raindrop
+
+If you do not have a Raindrop Application yet, visit the [Raindrop.io App Management Console](https://app.raindrop.io/settings/integrations) and create a new application.
+
+In the "OAuth Redirect URL" field you need to enter the following and replace `<your-huginn-domain.com>` with the domain of your Huginn instance: `https://<your-huginn-domain.com>/auth/raindrop/callback`
+
+Use `http` instead of `https` only if your Huginn instance is intentionally served without SSL.
+
+After you create your application you should see your "Client ID" and "Client Secret".  Do the following:
+
+* If you're hosting Huginn yourself, open your Huginn `.env` file and set `RAINDROP_CLIENT_ID` to the `Client ID` and `RAINDROP_CLIENT_SECRET` to the `Client Secret`.
+* If you're using Heroku, set the necessary environment variables with `heroku config:set RAINDROP_CLIENT_ID=YOUR-CLIENT-ID` and `heroku config:set RAINDROP_CLIENT_SECRET=YOUR-CLIENT-SECRET`.
+* If you're using OpenShift, set the necessary environment variables with `rhc env set RAINDROP_CLIENT_ID=YOUR-CLIENT-ID` and `rhc env set RAINDROP_CLIENT_SECRET=YOUR-CLIENT-SECRET`.
+
+After you restart your Huginn instance you should be able to authenticate with Raindrop via the Services page.
+
+Raindrop access tokens expire after two weeks.  Huginn stores the refresh token returned by Raindrop and refreshes the access token automatically.
+
+## Threads
+
+If you do not have a Threads Application yet, visit the [Meta App Dashboard](https://developers.facebook.com/apps/) and create an app with Threads API access.
+
+In the OAuth redirect URI settings you need to enter the following and replace `<your-huginn-domain.com>` with the domain of your Huginn instance: `https://<your-huginn-domain.com>/auth/threads/callback`
+
+Use `http` instead of `https` only if your Huginn instance is intentionally served without SSL.
+
+Huginn requests the `threads_basic` and `threads_content_publish` permissions.  Make sure your app is configured for those permissions in Meta's dashboard.
+
+After you create your application, note down the Threads "App ID" and "App Secret".  Do the following:
+
+* If you're hosting Huginn yourself, open your Huginn `.env` file and set `THREADS_APP_ID` to the `App ID` and `THREADS_APP_SECRET` to the `App Secret`.
+* If you're using Heroku, set the necessary environment variables with `heroku config:set THREADS_APP_ID=YOUR-APP-ID` and `heroku config:set THREADS_APP_SECRET=YOUR-APP-SECRET`.
+* If you're using OpenShift, set the necessary environment variables with `rhc env set THREADS_APP_ID=YOUR-APP-ID` and `rhc env set THREADS_APP_SECRET=YOUR-APP-SECRET`.
+
+After you restart your Huginn instance you should be able to authenticate with Threads via the Services page.
+
+Threads user access tokens are first exchanged for long-lived tokens.  Long-lived tokens are valid for 60 days and must be refreshed before they expire.  Huginn stores the long-lived token and refreshes it automatically.
 
 ## Tumblr
 
