@@ -33,22 +33,26 @@ Please feel free to add to this wiki!
 
 ### Deploying Huginn
 
-* [Installation guide for Ubuntu/Debian](https://github.com/cantino/huginn/tree/master/doc/manual)
-* [Run Huginn on Heroku](https://github.com/cantino/huginn/blob/master/doc/heroku/install.md)
+Official documentation, maintained in the repository:
+
+* [Run Huginn with Docker](https://github.com/huginn/huginn/blob/master/doc/docker/install.md) (recommended)
+* [Installation guide for Ubuntu/Debian](https://github.com/huginn/huginn/tree/master/doc/manual)
+* [Deployment with Capistrano](https://github.com/huginn/huginn/blob/master/doc/manual/capistrano.md)
+* [Run Huginn on Heroku](https://github.com/huginn/huginn/blob/master/doc/heroku/install.md)
+* [Running separate job workers](https://github.com/huginn/huginn/blob/master/Procfile)
+* [Sponsored hosting providers](https://github.com/huginn/huginn/blob/master/doc/sponsors.md)
+
+Community guides.  These are written and maintained by their authors, and are not tested or endorsed by the Huginn project.  Some may be outdated.
+
 * [Run Huginn on GCP](https://blog.colinarms.com/personal-automation-with-huginn-using-slack-docker-and-gcp)
-* [Deployment with Capistrano](https://github.com/cantino/huginn/blob/master/doc/manual/capistrano.md)
-* [Using Huginn on predeployed Docker container](https://github.com/huginn/huginn/blob/master/doc/docker/install.md)
+* [Deploying Huginn with Docker on Google Cloud Platform](https://jiayiliu.me/post/2020-08-21-huginn-docker-tmux-gcp/)
+* [Running Huginn under a Docker Swarm Mode cluster](https://geek-cookbook.funkypenguin.co.nz/recipies/huginn/)
+* [[Mini Tutorial for installing huginn on dokku]]
 * [[Deploying huginn on any server or virtualbox using chef solo and/or vagrant]]
 * [[Apache Huginn configuration]]
 * [[Backing up Huginn]]
-* [Running Many Job Workers](https://github.com/cantino/huginn/blob/master/Procfile#L33-L50)
-* [[Mini Tutorial for installing huginn on dokku]]
-* [Installation Guide for Huginn on C9 or Cloud 9](https://github.com/cantino/huginn/wiki/Deploying-Huginn-on-C9-or-Cloud-9)
-* [Automated deployment on DigitalOcean with Fodor.xyz](https://github.com/cantino/huginn/wiki/Automated-deployment-on-DigitalOcean-with-Fodor.xyz)
-* [Running Huginn under a Docker Swarm Mode cluster](https://geek-cookbook.funkypenguin.co.nz/recipies/huginn/)
-* [Deploying Huginn with Docker on Google Cloud Platform](https://jiayiliu.me/post/2020-08-21-huginn-docker-tmux-gcp/)
 * [Huginn one-click deployment on Cloudzy](https://cloudzy.com/marketplace/huginn/)
- 
+
 ### Extending Huginn
 
 * [[Creating a new Agent]]
