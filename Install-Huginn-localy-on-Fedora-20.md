@@ -4,7 +4,7 @@ This document describes how to install Huginn on a Fedora 20 machine. This tutor
 `sudo yum install -y ruby ruby-devel rubygem-bundler rubygem-rake mysql-server mysql-devel gcc gcc-c++ git`
 
 # Get huginn
-* `git clone https://github.com/cantino/huginn.git`
+* `git clone https://github.com/huginn/huginn.git`
 * `cd huginn`
 
 

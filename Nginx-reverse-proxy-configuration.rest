@@ -1,4 +1,4 @@
-This guide intended to be used for **Huginn running in Docker**. If you don't use Docker or want a more customised configuration, see the sample configuration in the application repository at https://github.com/cantino/huginn/tree/master/deployment/nginx/.
+This guide intended to be used for **Huginn running in Docker**. If you don't use Docker or want a more customised configuration, see the sample configuration in the application repository at https://github.com/huginn/huginn/tree/master/deployment/nginx/.
 
 Configuration
 -------------

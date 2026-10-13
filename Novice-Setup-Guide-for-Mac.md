@@ -1,6 +1,6 @@
 # Novice Setup Guide for Mac
 
-Written by a Ruby novice for those who are clueless during set up as well.  These instructions have been modified for Mac. See the original [Linux version here](https://github.com/cantino/huginn/wiki/Novice-setup-guide)
+Written by a Ruby novice for those who are clueless during set up as well.  These instructions have been modified for Mac. See the original [Linux version here](https://github.com/huginn/huginn/wiki/Novice-setup-guide)
 
 
 ## Step 1 - Clone the repository
@@ -11,7 +11,7 @@ Verify you have [git][git] installed on your machine, go to a directory where yo
 [git]: http://git-scm.com/
 
 ```shell
-git clone git://github.com/cantino/huginn.git
+git clone https://github.com/huginn/huginn.git
 ```
 
 ### Troubleshooting
@@ -119,5 +119,5 @@ mysql.server start
 
 From here on, the [Quick Start][quick-start] section of the [README][README] should be able to guide you from the instructions at "Run `bundle exec foreman start`..." 
 
-[quick-start]: https://github.com/cantino/huginn#quick-start
-[README]: https://github.com/cantino/huginn#readme
+[quick-start]: https://github.com/huginn/huginn#quick-start
+[README]: https://github.com/huginn/huginn#readme

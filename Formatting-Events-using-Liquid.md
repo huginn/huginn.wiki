@@ -6,7 +6,7 @@ https://shopify.dev/docs/themes/liquid
 
 ### Basic usage of Liquid
 
-For some simple examples have a look at the [HipChat](https://github.com/cantino/huginn/blob/07243cee345060316ff2b27530e20e38e72d7713/app/models/agents/hipchat_agent.rb) or [Pushbullet](https://github.com/cantino/huginn/blob/07243cee345060316ff2b27530e20e38e72d7713/app/models/agents/pushbullet_agent.rb) agents. Given the payload of the event your agents consumes is a hash with just one key named `message` you would just need to write `{{message}}` to dynamically use the value of this key.
+For some simple examples have a look at the [HipChat](https://github.com/huginn/huginn/blob/07243cee345060316ff2b27530e20e38e72d7713/app/models/agents/hipchat_agent.rb) or [Pushbullet](https://github.com/huginn/huginn/blob/07243cee345060316ff2b27530e20e38e72d7713/app/models/agents/pushbullet_agent.rb) agents. Given the payload of the event your agents consumes is a hash with just one key named `message` you would just need to write `{{message}}` to dynamically use the value of this key.
 
 To format the output you can use filters, they basically work like UNIX pipes:  
 `{{ 'hello' | replace: 'hello', 'hi' | upcase }}` would output `HI`.  
@@ -74,7 +74,7 @@ A typical use case is in the `template` option of a WebsiteAgent, where it takes
 If a given string is not a valid absolute HTTP URL or in case of too many redirects, the original string is returned.
 If any network/protocol error occurs while following redirects, the last URL followed is returned.
 
-e.g. When a variable `short_url` contains a URL "https://goo.gl/tfDrI", `{{ short_url | uri_expand }}` expands to "https://github.com/cantino/huginn".
+e.g. When a variable `short_url` contains a URL "https://goo.gl/tfDrI", `{{ short_url | uri_expand }}` expands to "https://github.com/huginn/huginn".
 
 
 #### `to_xpath`
@@ -220,7 +220,7 @@ Now we generate a nice HTML formatted message using Liquid. This is the HipchatA
     ```
 
     Other readable date output formats are available, see the reference page: http://shopify.github.io/liquid/filters/date/
-- See [this comment](https://github.com/cantino/huginn/issues/1589#issuecomment-234781489) for an example of extracting data in a loop.
+- See [this comment](https://github.com/huginn/huginn/issues/1589#issuecomment-234781489) for an example of extracting data in a loop.
 - Limit the description of an RSS feed to 500 characters with the following code for the EventFormattingAgent:
     ```json
     {

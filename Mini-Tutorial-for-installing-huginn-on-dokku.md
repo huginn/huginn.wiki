@@ -12,7 +12,7 @@ Mini-Tutorial for installing huginn on dokku
 Let's assume a dokku installation at "dokku.me". The ssh user is "root".
 
 ```
-git clone https://github.com/cantino/huginn.git
+git clone https://github.com/huginn/huginn.git
 cd huginn
 ssh -t root@dokku.me dokku apps:create huginn
 git remote add dokku dokku@dokku.me:huginn

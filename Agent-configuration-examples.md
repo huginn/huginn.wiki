@@ -142,7 +142,7 @@ As of 2015-02-20 you can replicate adding a page to Gimme Bar without API access
 
 ## Wunderlist Agent
 
-Make sure you set up a [Wunderlist OAuth Application](https://github.com/cantino/huginn/wiki/Configuring-OAuth-applications#wunderlist). Then authenticate against Wunderlist in the `Services` section of your huginn installation.
+Make sure you set up a [Wunderlist OAuth Application](https://github.com/huginn/huginn/wiki/Configuring-OAuth-applications#wunderlist). Then authenticate against Wunderlist in the `Services` section of your huginn installation.
 
 ### XKCD to Wunderlist
 

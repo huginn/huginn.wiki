@@ -6,7 +6,7 @@
 
 1. Install the [rhc](https://developers.openshift.com/en/getting-started-client-tools.html) command line tool (could be as simple as `gem install rhc`) and then run `rhc setup`.
 
-1. Checkout the [openshift](https://github.com/cantino/huginn/tree/openshift) Huginn branch.
+1. Checkout the [openshift](https://github.com/huginn/huginn/tree/openshift) Huginn branch.
 
 1. Run our OpenShift setup script! (**Currently brittle or broken.**)
 

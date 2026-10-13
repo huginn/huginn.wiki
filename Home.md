@@ -1,18 +1,17 @@
 # Huginn Wiki
 
-Please feel free to add to this wiki!
+Please feel free to add to this wiki!  Ask questions in [GitHub Discussions](https://github.com/huginn/huginn/discussions).
 
 ### Using Huginn
 
-* Setting up Locally - [Instructions](https://gist.github.com/mjhea0/b6b58eefc38985380ff9) / [Video](http://www.youtube.com/watch?v=xJTwaRl2_Iw)
-* [Never Forget Your Umbrella Again, with Huginn](http://blog.andrewcantino.com/blog/2014/01/12/never-forget-your-umbrella-again-with-huginn/)
-* [Adding RSS Feeds to Any Site With Huginn](http://blog.andrewcantino.com/blog/2014/04/13/adding-rss-feeds-to-any-site-with-huginn/)
-* [Know when the world changes– with Huginn](http://blog.andrewcantino.com/blog/2014/03/17/know-when-the-world-changes-with-huginn/)
-* [Using Huginn Scenarios to Save Money](http://blog.andrewcantino.com/blog/2014/09/13/using-huginn-scenarios-to-save-money/)
+* [[Novice setup guide]] - setting up Huginn for development
+* [Never Forget Your Umbrella Again, with Huginn](http://blog.andrewcantino.com/blog/2014/01/12/never-forget-your-umbrella-again-with-huginn/) (2014)
+* [Adding RSS Feeds to Any Site With Huginn](http://blog.andrewcantino.com/blog/2014/04/13/adding-rss-feeds-to-any-site-with-huginn/) (2014)
+* [Know when the world changes– with Huginn](http://blog.andrewcantino.com/blog/2014/03/17/know-when-the-world-changes-with-huginn/) (2014)
+* [Using Huginn Scenarios to Save Money](http://blog.andrewcantino.com/blog/2014/09/13/using-huginn-scenarios-to-save-money/) (2014)
 * [[Agent Configuration Examples]]
-* [[Novice setup guide]]
 * [[Formatting Events and Options using Liquid|Formatting Events using Liquid]]
-* [[Configuring OAuth applications]] (such as Twitter, Basecamp, Dropbox, Tumblr, etc.)
+* [[Configuring OAuth applications]] (such as Dropbox, Tumblr, and Twitter)
 * [[Private development instructions]]
 * [[Using PostgreSQL instead of MySQL]]
 * [Running Huginn on minimal systems with low RAM & CPU e.g. Raspberry Pi](https://github.com/huginn/huginn/wiki/Running-Huginn-on-minimal-systems-with-low-RAM-&-CPU-e.g.-Raspberry-Pi)
@@ -56,6 +55,8 @@ Community guides.  These are written and maintained by their authors, and are no
 ### Extending Huginn
 
 * [[Creating a new Agent]]
+* [huginn_agent](https://github.com/huginn/huginn_agent) - publish your Agents as gems
+* [Contributing guide](https://github.com/huginn/huginn/blob/master/CONTRIBUTING.md)
 * [[Debugging an agent]]
-* [Official Agent Suggestions Thread](https://github.com/cantino/huginn/issues/353) - Please add ideas for new Agents!
+* [Official Agent Suggestions Thread](https://github.com/huginn/huginn/issues/353) - Please add ideas for new Agents!
 * [Scenarios Sharing Subreddit](https://www.reddit.com/r/youragents/) - Please share your scenarios!

@@ -30,7 +30,7 @@
           "options": {
             "expected_update_period_in_days": "5",
             "clean": "true",
-            "url": "https://github.com/cantino/huginn/commits/master.atom"
+            "url": "https://github.com/huginn/huginn/commits/master.atom"
           },
           "schedule": "every_5h",
           "keep_events_for": 0

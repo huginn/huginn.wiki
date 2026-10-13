@@ -410,7 +410,7 @@ Enter the following
 _hit enter_
 
 
-`git clone git://github.com/cantino/huginn.git`
+`git clone https://github.com/huginn/huginn.git`
 
 
 _hit enter_

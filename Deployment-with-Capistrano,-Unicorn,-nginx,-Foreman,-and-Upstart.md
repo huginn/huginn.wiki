@@ -1,1 +1,1 @@
-The Capistrano documentation was moved to the [repository](https://github.com/cantino/huginn/blob/master/doc/manual/capistrano.md).
+The Capistrano documentation was moved to the [repository](https://github.com/huginn/huginn/blob/master/doc/manual/capistrano.md).

@@ -15,7 +15,7 @@ please share your experience.
 To free up memory disable any unused optional Agent in huginn/Gemfile (read the inside comments for instructions). 
 
 ### Reducing the agents activity rate
-It is also possible to lower the refresh activity of huginn/lib/huginn_scheduler.rb - by default the frequency is set to 0.3s. You can change and experiment by adding (frequency: x) to the Scheduler.new ([hint at where to decrease the huginn activity](https://github.com/cantino/huginn/issues/534#issuecomment-56652152))
+It is also possible to lower the refresh activity of huginn/lib/huginn_scheduler.rb - by default the frequency is set to 0.3s. You can change and experiment by adding (frequency: x) to the Scheduler.new ([hint at where to decrease the huginn activity](https://github.com/huginn/huginn/issues/534#issuecomment-56652152))
 
 On the RPi a value of 3 is working well.
 
@@ -50,7 +50,7 @@ broadcast 192.168.1.255
 
 ### Use Init Script instead of Upstart on Raspbian (Debian)
 
-If you want to deploy via the [Capistrano Tutorial](https://github.com/cantino/huginn/wiki/Deployment-with-Capistrano,-Unicorn,-nginx,-Foreman,-and-Upstart) but want to use SysVinit instead of upstart - then 
+If you want to deploy via the [Capistrano Tutorial](https://github.com/huginn/huginn/wiki/Deployment-with-Capistrano,-Unicorn,-nginx,-Foreman,-and-Upstart) but want to use SysVinit instead of upstart - then 
 include the following foreman export gem in your Gemfile.
 ```
 gem 'foreman-export-initscript'

@@ -1,128 +1,118 @@
 # Novice Setup Guide
 
-Written by a Ruby novice for those who are clueless during set up as well.  These instructions are for Linux.
+This guide walks you through setting up Huginn for development on Linux or macOS, for people who are new to Ruby.  If you only want to run Huginn, use the [Docker image](https://github.com/huginn/huginn#try-it-with-docker) instead; it needs none of these steps.
 
-Note: It's *much* easier to get the project setup and going on Linux than Windows. If you're on Windows, grab a [Linux VM ](http://www.osboxes.org/) for [VMWare Player](https://www.vmware.com/products/player) or [Virtual Box](https://www.virtualbox.org/) and follow the instructions below.
-If you're on a Mac, view revised guide [here](https://github.com/huginn/huginn/wiki/Novice-Setup-Guide-for-Mac).
+On Windows, use [WSL](https://learn.microsoft.com/windows/wsl/install) or a Linux virtual machine and follow the Linux instructions.
 
-There is also a (very verbose) [OpenSUSE 13.2 install guide](https://github.com/huginn/huginn/wiki/OpenSUSE-13.2---From-distro-install-to-installed-Huginn).
+## Step 1 - Install build tools and libraries
 
-## Step 1 - Clone the repository
-Since you are on GitHub, you have probably done this step a thousand times before.
+Ruby and several gems are compiled from source, so you need a compiler and some libraries.
 
-Verify you have [git][git] installed on your machine, go to a directory where you would like to work, and clone the repository.
-
-[git]: http://git-scm.com/
+On Debian or Ubuntu:
 
 ```shell
-git clone git://github.com/huginn/huginn.git
+sudo apt-get install -y build-essential git curl libssl-dev libyaml-dev zlib1g-dev libffi-dev libreadline-dev pkg-config
 ```
 
-### Troubleshooting
-If you fail to clone the repository because of environment issue to block git protocol, retry it again after '.gitconfig in your home folder' is changed
-```shell
-[url "https://github.com"]
-      insteadof = git://github.com
-```
+On macOS, install the Xcode command line tools with `xcode-select --install`, then install [Homebrew](https://brew.sh/) and run `brew install libyaml openssl`.
 
-## Step 2 - Install ruby and gem
-Install [ruby][ruby] (2.6.x) and [gem][gem]. You can either download them and compile manually or install via your OS' package manager (e.g. [homebrew][homebrew] for Mac OS X or [apt][apt] for Ubuntu).  We recommend using [rvm](http://rvm.io/) or [rbenv](https://github.com/sstephenson/rbenv).  You will also need MySQL or Postgres, both of which can also be installed via your package manager.
-
-[ruby]: http://www.ruby-lang.org/en/
-[gem]: http://rubygems.org/
-[apt]: http://linux.die.net/man/8/apt-get
-[homebrew]: http://brew.sh
-
-## Step 3 - Install rake and bundler
-Now that we have [gem][gem] installed, we can install [rake][rake], the ruby build utility, and [bundler][bundler], the ruby gem dependency manager.  You shouldn't need to do this step if you're using rvm or rbenv.
+## Step 2 - Clone the repository
 
 ```shell
-gem install rake bundler
+git clone https://github.com/huginn/huginn.git
+cd huginn
 ```
 
-[rake]: http://rake.rubyforge.org/
-[bundler]: http://gembundler.com/
+If you plan to send pull requests, fork the repository on GitHub first and clone your fork instead.
 
-## Step 4 - Install local dependencies
+## Step 3 - Install Ruby
 
-Verify you are in the cloned `huginn` directory.
+The Ruby version Huginn uses is listed in `mise.toml`.  The easiest way to install it is [mise](https://mise.jdx.dev/), which reads that file:
 
-Make a copy of the .env file, otherwise bundle will fail.
+```shell
+mise install
+```
+
+Other version managers such as [rbenv](https://github.com/rbenv/rbenv) work too; install the version from `mise.toml`.  Do not use the Ruby that came with your operating system, which is usually too old.
+
+[Bundler](https://bundler.io/), the Ruby dependency manager, comes with Ruby.
+
+## Step 4 - Install Node.js
+
+Huginn loads some frontend libraries, such as Font Awesome, from npm.  Install a current LTS release of [Node.js](https://nodejs.org/), for example with `mise use node@lts` or your package manager.
+
+## Step 5 - Install a database
+
+Huginn needs MySQL or PostgreSQL.  Install the server and the client development library, which the database gem is compiled against.
+
+For MySQL on Debian or Ubuntu:
+
+```shell
+sudo apt-get install -y default-mysql-server default-libmysqlclient-dev
+```
+
+For PostgreSQL on Debian or Ubuntu:
+
+```shell
+sudo apt-get install -y postgresql libpq-dev
+```
+
+On macOS, use `brew install mysql` or `brew install postgresql`, and start it with `brew services start`.
+
+Then create a database user for Huginn that can create its databases (`huginn_development` and `huginn_test`).  Replace `your-password` with a password of your choice.
+
+For MySQL:
+
+```shell
+sudo mysql -e "CREATE USER 'huginn'@'localhost' IDENTIFIED BY 'your-password'; GRANT ALL PRIVILEGES ON \`huginn\\_%\`.* TO 'huginn'@'localhost';"
+```
+
+For PostgreSQL:
+
+```shell
+sudo -u postgres createuser --createdb --pwprompt huginn
+```
+
+## Step 6 - Configure and install dependencies
 
 ```shell
 cp .env.example .env
+bundle install
+npm install
 ```
 
-As mentioned, [bundler][bundler] helps to manage dependencies. Run `bundle` to install Huginn's dependencies.
-
-```shell
-bundle
-```
-
-### Troubleshooting
-#### mysql2
-If you receive an error like the one below, you have failed to install the [mysql2][mysql2] gem. Continue reading after the error message.
-
-[mysql2]: https://github.com/brianmario/mysql
-
-```
-Building native extensions.  This could take a while...
-ERROR:  Error installing mysql2:
-  ERROR: Failed to build gem native extension.
-
-        /usr/bin/ruby1.9.1 extconf.rb
-checking for rb_thread_blocking_region()... yes
-checking for rb_wait_for_single_fd()... yes
-checking for mysql_query() in -lmysqlclient... no
-checking for main() in -lm... yes
-checking for mysql_query() in -lmysqlclient... no
-checking for main() in -lz... yes
-checking for mysql_query() in -lmysqlclient... no
-checking for main() in -lsocket... no
-checking for mysql_query() in -lmysqlclient... no
-checking for main() in -lnsl... yes
-checking for mysql_query() in -lmysqlclient... no
-checking for main() in -lmygcc... no
-checking for mysql_query() in -lmysqlclient... no
-*** extconf.rb failed ***
-```
-
-You must install the [proper dependencies][mysql2-deps] for [mysql2][mysql2]. One of the following commands will install them on Ubuntu (not all commands will run/find a package):
-
-```shell
-apt-get install libmysqlclient-dev
-apt-get install mysql-devel
-```
-
-[mysql2-deps]: https://github.com/brianmario/mysql2#installing
-
-Once you have installed the dependencies, you can install [mysql2][mysql2] individually via `gem install mysql2`. After it installs, re-run `bundle`.
-
-## Step 5 - Create a secret
-
-Create a secret key...
-
-```shell
-rake secret
-```
-
-...and edit the .env file, pasting the newly generated key into the section near the top
+Generate a secret key with `bundle exec rake secret`, and paste it into `.env`:
 
 ```shell
 APP_SECRET_TOKEN=<new value here>
 ```
 
-## Step 6 - Install and start mysql-server
-Install [mysql-server][mysql-server] and start it up (`apt-get` will automatically start the process).
-
-[mysql-server]: https://launchpad.net/mysql-server
+Set the database user you created:
 
 ```shell
-apt-get install mysql-server
+DATABASE_USERNAME=huginn
+DATABASE_PASSWORD=your-password
 ```
 
-## Step 7 - Follow the rest of Quick Start
-From here on, the [Getting Started][getting-started] section of the [README][README] should be able to guide you.
+For PostgreSQL, also set `DATABASE_ADAPTER=postgresql` and `DATABASE_HOST=localhost`.
 
-[getting-started]: https://github.com/huginn/huginn#getting-started
-[README]: https://github.com/huginn/huginn#readme
+## Step 7 - Create the database and start Huginn
+
+```shell
+bundle exec rake db:create db:migrate db:seed
+bundle exec foreman start
+```
+
+Open http://localhost:3000/ and log in as `admin` with the password printed by `rake db:seed`.
+
+From here on, the [Local development](https://github.com/huginn/huginn#local-development) section of the README and [CONTRIBUTING.md](https://github.com/huginn/huginn/blob/master/CONTRIBUTING.md) will guide you.
+
+## Troubleshooting
+
+### The `mysql2` or `pg` gem fails to build
+
+`bundle install` fails with `Failed to build gem native extension` when the database client library is missing.  Install `default-libmysqlclient-dev` (MySQL) or `libpq-dev` (PostgreSQL) as shown in step 5, and run `bundle install` again.
+
+### Ruby fails to build
+
+Make sure the libraries in step 1 are installed, then run `mise install` again.  On macOS, check that Homebrew's `openssl` and `libyaml` are installed.

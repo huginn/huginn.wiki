@@ -1,6 +1,6 @@
 1. You will need an account with a [Cloud Foundry](http://www.cloudfoundry.com) v2 provider (eg, [run.pivotal.io](http://run.pivotal.io), [IBM Bluemix](https://console.ng.bluemix.net/) or [anynines.com](http://anynines.com)), and the `cf` command line app correctly configured.
 
-1. Clone the repo - `git clone https://github.com/cantino/huginn.git`
+1. Clone the repo - `git clone https://github.com/huginn/huginn.git`
 
 1. Change to the root of your working copy
 1. Copy `manifest.yml.sample` to `manifest.yml`, then edit the `name:` field replacing huginn with a unique name

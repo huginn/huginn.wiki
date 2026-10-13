@@ -46,7 +46,7 @@ In the `.env`, change the database setup section to the following:
 ### Continue With Install ###
 Everything else should continue as normal.
 
-[novice-setup-guide]: https://github.com/cantino/huginn/wiki/Novice-setup-guide
+[novice-setup-guide]: https://github.com/huginn/huginn/wiki/Novice-setup-guide
 [postgresql]: http://www.postgresql.org/
 
 If you are developing new agent gem, after installation and subsequently when creating a new agent you may get following error:

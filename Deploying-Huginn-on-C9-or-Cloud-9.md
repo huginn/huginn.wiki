@@ -5,7 +5,7 @@ Deploying Huginn on C9 or Cloud 9
 
 ```
 
-git clone git://github.com/cantino/huginn.git
+git clone https://github.com/huginn/huginn.git
 cd huginn/
 cp .env.example .env
 bundle
@@ -18,7 +18,7 @@ bundle exec rake db:seed
 
 >  bundle exec rake db:seed <-- cannot download sample.
 NOTE: The example 'SF Weather Agent' will not work until you edit it and put in a free API key from http://www.wunderground.com/weather/api/
-See the Huginn Wiki for more Agent examples!  https://github.com/cantino/huginn/wiki
+See the Huginn Wiki for more Agent examples!  https://github.com/huginn/huginn/wiki
 
 2- finally, you need to change the port number to $PORT and if still not work then change localhost to $IP in the following config file:
 .env

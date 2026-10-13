@@ -1,6 +1,6 @@
 # Browser Emulation Using PhantomJs Cloud
 
-**Problem:** Certain sites have ugly source code and/or render the page using JavaScript, making it next to impossible to use the Website Agent. (Described in issue [#888](https://github.com/cantino/huginn/issues/888))
+**Problem:** Certain sites have ugly source code and/or render the page using JavaScript, making it next to impossible to use the Website Agent. (Described in issue [#888](https://github.com/huginn/huginn/issues/888))
 
 **Solution:** Use [PhantomJs Cloud](https://phantomjscloud.com/) to emulate the browser and return a fully rendered DOM. This allows the Website Agent to then properly scrape dynamic content from JavaScript-heavy pages.
 
@@ -180,7 +180,7 @@ _Propagate immediately_: Yes
 }
 ```
 
-> __Note__: Huginn's [`uri_escape`](https://github.com/cantino/huginn/wiki/Formatting-Events-using-Liquid) doesn't escape same as Javascript `encodeURIComponent`
+> __Note__: Huginn's [`uri_escape`](https://github.com/huginn/huginn/wiki/Formatting-Events-using-Liquid) doesn't escape same as Javascript `encodeURIComponent`
 
 
 ### 4. WebsiteAgent 
