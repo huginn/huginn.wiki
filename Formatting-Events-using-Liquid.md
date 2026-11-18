@@ -47,6 +47,7 @@ An Agent object has the following keys (excerpt).
 
 | Filter | Description |
 |--------|-------------|
+| `liquid_escape` | preserves Liquid expressions and tags as text when a value is rendered as a template later. |
 | `uri_escape` | returns a URI escaped string, useful when generating URL query strings. |
 | `to_uri` | parses an input into a URI object, optionally resolving it against a base URI if given. |
 | `rebase_hrefs` | takes a fragment of HTML/XML and replaces all relative URL references in it with their absolute URLs, using a given URL as base. |
@@ -60,6 +61,21 @@ An Agent object has the following keys (excerpt).
 | `group_by` | groups an array of items by a a property (analogous to `array.group_by(&:property_name)` in ruby) |
 
 ### Details
+
+#### `liquid_escape`
+
+Use this filter when an event value becomes a complete option string that another Agent will render.  For example, set these Commander Agent options:
+
+```json
+{
+  "action": "configure",
+  "configure_options": {
+    "message": "{{ text | liquid_escape }}"
+  }
+}
+```
+
+If the event's `text` is `Hello {{ name }}`, the target Agent renders its `message` as `Hello {{ name }}`, with the expression still visible as text.  The filter escapes the Liquid opening delimiters `{{` and `{%` and leaves ordinary braces unchanged.
 
 #### `to_uri`
 
