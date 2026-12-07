@@ -25,6 +25,7 @@ Please feel free to add to this wiki!  Ask questions in [GitHub Discussions](htt
 * [[Browser Emulation Using PhantomJS Cloud]]
 * [[Browser Emulation using fulldom-server]] (easier, but requires a server with shell access)
 * [[Browser Emulation using browserless]] (self hosted)
+* [Monitor a JavaScript-rendered timetable with Moli and the Website Agent](https://github.com/huginn/huginn/wiki/Monitor-a-JavaScript%E2%80%90rendered-timetable-with-Moli-and-the-Website-Agent)
 * [[Dealing with Deleted Agent Types]]
 * [Using Email Agent and Gmail with 2 Step Verification](https://github.com/huginn/huginn/wiki/Using-Email-Agent-and-Gmail-with-2-Step-Verification)
 * [[Merge Events from Multiple Feeds]]
